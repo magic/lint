@@ -63,7 +63,7 @@
     "@magic-modules/pre": "0.0.12",
     "@magic-themes/docs": "0.0.15",
     "@magic/core": "0.0.165",
-    "@magic/format": "0.0.83",
+    "@magic/format": "0.0.84",
     "@magic/test": "0.3.63",
     "@types/node": "26.6.11",
     "typescript": "npm:@typescript/typescript6"
