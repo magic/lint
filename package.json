@@ -55,16 +55,16 @@
     "@magic/fs": "0.0.41",
     "@magic/log": "0.1.26",
     "@magic/types": "0.1.42",
-    "oxlint": "1.95.0"
+    "oxlint": "1.96.0"
   },
   "devDependencies": {
     "@magic-modules/light-switch": "0.0.12",
     "@magic-modules/no-spy": "0.0.9",
     "@magic-modules/pre": "0.0.12",
     "@magic-themes/docs": "0.0.15",
-    "@magic/core": "0.0.164",
+    "@magic/core": "0.0.165",
     "@magic/format": "0.0.83",
-    "@magic/test": "0.3.62",
+    "@magic/test": "0.3.63",
     "@types/node": "26.6.11",
     "typescript": "npm:@typescript/typescript6"
   },
