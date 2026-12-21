@@ -1,5 +1,9 @@
 ### Changelog
 
+#### 0.0.10
+
+- update dependencies
+
 #### 0.0.9
 
 - update dependencies
