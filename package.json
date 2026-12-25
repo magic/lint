@@ -64,7 +64,7 @@
     "@magic-themes/docs": "0.0.15",
     "@magic/core": "0.0.166",
     "@magic/format": "0.0.87",
-    "@magic/test": "0.3.67",
+    "@magic/test": "0.3.72",
     "@types/node": "26.6.12",
     "typescript": "npm:@typescript/typescript6"
   },
