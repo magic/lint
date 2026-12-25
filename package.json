@@ -1,6 +1,6 @@
 {
   "name": "@magic/lint",
-  "version": "0.0.10",
+  "version": "0.0.11",
   "description": "lints your code using oxlint.",
   "homepage": "https://magic.github.io/lint",
   "bugs": {
